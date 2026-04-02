@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ShortsBlocker</string>
+    <string name="accessibility_description">Блокирует YouTube Shorts, отображая оверлей при переходе в раздел Shorts</string>
+    <string name="overlay_title">Shorts заблокированы</string>
+    <string name="overlay_subtitle">Эта функция отключена</string>
+    <string name="btn_back">← Назад</string>
+    <string name="btn_open_accessibility">Открыть настройки доступности</string>
+    <string name="btn_overlay_permission">Разрешение оверлея</string>
+    <string name="status_active">Сервис активен</string>
+    <string name="status_inactive">Сервис неактивен</string>
+</resources>
