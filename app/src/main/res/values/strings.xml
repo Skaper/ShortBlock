@@ -6,6 +6,7 @@
     <string name="btn_back">← Назад</string>
     <string name="btn_open_accessibility">Открыть настройки доступности</string>
     <string name="btn_overlay_permission">Разрешение оверлея</string>
+    <string name="btn_battery_optimization">Отключить оптимизацию батареи</string>
     <string name="status_active">Сервис активен</string>
     <string name="status_inactive">Сервис неактивен</string>
 </resources>

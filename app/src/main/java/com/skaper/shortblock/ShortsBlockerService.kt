@@ -78,17 +78,13 @@ class ShortsBlockerService : AccessibilityService() {
         }
     }
 
-    // Variant 2: className from the event contains "shorts"
     private fun checkEventClass(event: AccessibilityEvent): Boolean {
         val className = event.className?.toString() ?: return false
         val matched = className.contains("shorts", ignoreCase = true)
-        if (matched) {
-            Log.d(TAG, "[V2] className match: $className")
-        }
+        if (matched) Log.d(TAG, "[V2] className match: $className")
         return matched
     }
 
-    // Variant 1: the "Shorts" tab in the bottom nav bar is selected
     private fun checkShortsTabSelected(): Boolean {
         val root = rootInActiveWindow ?: run {
             Log.d(TAG, "[V1] rootInActiveWindow is null")
@@ -108,7 +104,6 @@ class ShortsBlockerService : AccessibilityService() {
         val selected = node.isSelected
         val checked = node.isChecked
 
-        // Log every node that mentions "shorts" so we can see its state
         if (text.contains("shorts", ignoreCase = true) ||
             desc.contains("shorts", ignoreCase = true) ||
             viewId.contains("shorts", ignoreCase = true)
